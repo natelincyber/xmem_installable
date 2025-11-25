@@ -57,7 +57,7 @@ xmem2-eval = "xmem2.cli:eval_main"
 
 [tool.setuptools]
 # All packages are under xmem2 namespace
-packages = {find = {where = ".", include = ["xmem2*"]}}
+packages = {find = {where = ["."], include = ["xmem2*"]}}
 
 [tool.setuptools.package-data]
 "xmem2.util" = ["*.txt"]
