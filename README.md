@@ -1,4 +1,5 @@
 # XMem++
+#### NOTE: This is a clone of the original XMem++ repo refactored to be an installable package
 
 ## Production-level Video Segmentation From Few Annotated Frames
 

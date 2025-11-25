@@ -1,0 +1,23 @@
+# Include README and license files
+include README.md
+include LICENSE
+include LICENSE_PUMaVOS
+
+# Include requirements files
+include requirements.txt
+include requirements_demo.txt
+
+# Include text files in util directory
+include util/*.txt
+
+# Include all Python files (handled automatically, but explicit is good)
+recursive-include *.py
+
+# Exclude unnecessary files
+global-exclude __pycache__
+global-exclude *.py[cod]
+global-exclude *$py.class
+global-exclude .git*
+global-exclude *.so
+global-exclude .DS_Store
+

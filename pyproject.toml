@@ -1,0 +1,89 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xmem2"
+version = "1.0.0"
+description = "Production-level Video Segmentation From Few Annotated Frames"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Maksym Bekuzarov"},
+    {name = "Ariana Michelle Bermudez Venegas"},
+    {name = "Joon-Young Lee"},
+    {name = "Hao Li"}
+]
+keywords = ["video", "segmentation", "computer-vision", "deep-learning"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Multimedia :: Video",
+]
+
+dependencies = [
+    "progressbar2",
+    "numpy",
+    "pandas",
+    "tqdm",
+    "torch>=1.11.0",
+    "torchvision",
+    "opencv-python",
+    "Pillow",
+]
+
+[project.optional-dependencies]
+demo = [
+    "PyQt5",
+    "Cython",
+    "scipy",
+]
+
+[project.scripts]
+xmem2-process-video = "xmem2.cli:process_video_main"
+xmem2-interactive = "xmem2.cli:interactive_demo_main"
+xmem2-import = "xmem2.cli:import_existing_main"
+xmem2-train = "xmem2.cli:train_main"
+xmem2-eval = "xmem2.cli:eval_main"
+
+[tool.setuptools]
+# Package structure: include xmem2 package and all root-level modules
+# This allows both "from xmem2 import ..." and "from model import ..." to work
+package-dir = {"" = "."}
+packages = [
+    "xmem2",
+    "model",
+    "inference",
+    "inference.data",
+    "inference.frame_selection",
+    "inference.interact",
+    "inference.interact.fbrs",
+    "inference.interact.fbrs.inference",
+    "inference.interact.fbrs.inference.predictors",
+    "inference.interact.fbrs.inference.transforms",
+    "inference.interact.fbrs.model",
+    "inference.interact.fbrs.model.syncbn",
+    "inference.interact.fbrs.model.syncbn.modules",
+    "inference.interact.fbrs.model.syncbn.modules.functional",
+    "inference.interact.fbrs.model.syncbn.modules.nn",
+    "inference.interact.fbrs.utils",
+    "inference.interact.fbrs.utils.cython",
+    "inference.interact.s2m",
+    "dataset",
+    "util",
+    "scripts",
+]
+
+[tool.setuptools.package-data]
+"*" = ["*.txt", "*.md"]
+"util" = ["*.txt"]
+
