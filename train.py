@@ -9,13 +9,13 @@ import torch
 from torch.utils.data import DataLoader, ConcatDataset
 import torch.distributed as distributed
 
-from model.trainer import XMemTrainer
-from dataset.static_dataset import StaticTransformDataset
-from dataset.vos_dataset import VOSDataset
+from xmem2.model.trainer import XMemTrainer
+from xmem2.dataset.static_dataset import StaticTransformDataset
+from xmem2.dataset.vos_dataset import VOSDataset
 
-from util.logger import TensorboardLogger
-from util.configuration import Configuration
-from util.load_subset import load_sub_davis, load_sub_yv
+from xmem2.util.logger import TensorboardLogger
+from xmem2.util.configuration import Configuration
+from xmem2.util.load_subset import load_sub_davis, load_sub_yv
 
 
 """

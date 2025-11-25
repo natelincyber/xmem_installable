@@ -7,7 +7,7 @@ from PIL import Image
 import progressbar
 from tqdm import tqdm
 
-from util.image_loader import PaletteConverter
+from xmem2.util.image_loader import PaletteConverter
 
 
 def resize_preserve(img, size, interpolation):
@@ -60,7 +60,7 @@ if __name__ == "__main__":
             print(f"The project {args.name} already has masks in the workspace. Delete them first.")
             exit(0)
         
-        from util.palette import davis_palette
+        from xmem2.util.palette import davis_palette
         palette_converter = PaletteConverter(davis_palette)
 
         mask_files = sorted(p_masks.iterdir())

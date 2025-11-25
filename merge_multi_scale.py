@@ -10,9 +10,9 @@ from PIL import Image, ImagePalette
 
 from progressbar import progressbar
 from multiprocessing import Pool
-from util import palette
+from xmem2.util import palette
 
-from util.palette import davis_palette, youtube_palette
+from xmem2.util.palette import davis_palette, youtube_palette
 import shutil
 
 

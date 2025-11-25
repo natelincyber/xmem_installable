@@ -1,6 +1,6 @@
 import os
 import random
-from inference.run_on_video import run_on_video, select_k_next_best_annotation_candidates
+from xmem2.inference.run_on_video import run_on_video, select_k_next_best_annotation_candidates
 
 if __name__ == '__main__':
     # If pytorch cannot download the weights due to an ssl error, uncomment the following lines

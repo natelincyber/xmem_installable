@@ -2,7 +2,7 @@ import argparse
 import re
 from pathlib import Path
 
-from inference.run_on_video import run_on_video
+from xmem2.inference.run_on_video import run_on_video
 
 
 if __name__ == '__main__':

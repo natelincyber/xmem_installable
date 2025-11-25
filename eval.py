@@ -9,10 +9,10 @@ from torch.utils.data import DataLoader
 import numpy as np
 from PIL import Image
 
-from inference.data.test_datasets import LongTestDataset, DAVISTestDataset, YouTubeVOSTestDataset
-from inference.data.mask_mapper import MaskMapper
-from model.network import XMem
-from inference.inference_core import InferenceCore
+from xmem2.inference.data.test_datasets import LongTestDataset, DAVISTestDataset, YouTubeVOSTestDataset
+from xmem2.inference.data.mask_mapper import MaskMapper
+from xmem2.model.network import XMem
+from xmem2.inference.inference_core import InferenceCore
 
 from progressbar import progressbar
 
